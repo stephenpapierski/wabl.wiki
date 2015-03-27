@@ -1,1 +1,2 @@
-Welcome to the wabl wiki!
+# Problem Statement
+The goal of this project is to design and build a wheeled inverted pendulum, balancing about a single axis and limited to one-dimensional translational movement.  Such a pendulum ought to stabilize in both angle and position within a reasonable time frame as well as minimize power consumption.
