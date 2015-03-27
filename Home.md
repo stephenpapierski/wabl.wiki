@@ -2,12 +2,12 @@
 WABL is the Wheeled Autonomous Balancing Limb.
 
 This is an undergraduate engineering project at Taylor University with the design and analysis primarily performed by:
-+ Andrew Krock
++ Andrew Krock (<a href="https://github.com/ajkrock93" target="_blank">ajkrock93</a>)
 + Britton Finley
 + Christopher Shelor
 + Jonathan Wheeler
 + Josiah Steckenrider
-+ Stephen Papierski
++ Stephen Papierski (<a href="https://github.com/stephenpapierski" target="_blank">stephenpapierski</a>)
 
 ### Problem Statement
 The goal of this project is to design and build a wheeled inverted pendulum, balancing about a single axis and limited to one-dimensional translational movement.  Such a pendulum ought to stabilize in both angle and position within a reasonable time frame as well as minimize power consumption.
